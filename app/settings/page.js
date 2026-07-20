@@ -102,7 +102,7 @@ function ProfileTab() {
     email: 'rajesh@educationgateway.in',
     phone: '+91 98765 43210',
     role: 'Admin',
-    company: 'Education Gateway',
+    company: 'OzoneEducation',
   });
   const [saved, setSaved] = useState(false);
 
@@ -184,7 +184,7 @@ function ProfileTab() {
 /* ─── Workspace Tab ─── */
 function WorkspaceTab() {
   const [ws, setWs] = useState({
-    name: 'Education Gateway',
+    name: 'OzoneEducation',
     url: 'educationgateway.aiopsmedia.com',
     timezone: 'Asia/Kolkata',
     language: 'en',

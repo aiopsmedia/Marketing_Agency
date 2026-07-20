@@ -27,12 +27,12 @@ const popularArticles = [
 
 const faqData = [
   {
-    q: 'How do I get started with Education Gateway?',
+    q: 'How do I get started with OzoneEducation?',
     a: 'After signing up, head to Settings and complete your institution profile. Then connect your social media accounts, upload your branding assets, and run the Setup Wizard to configure your first automated campaign. The entire onboarding takes about 10 minutes.'
   },
   {
     q: 'Can I connect multiple social media accounts?',
-    a: 'Yes. Education Gateway supports unlimited connections across Instagram, Facebook, LinkedIn, YouTube, Twitter/X, and Google Business. Each account can have independent posting schedules, content calendars, and analytics tracking under your unified dashboard.'
+    a: 'Yes. OzoneEducation supports unlimited connections across Instagram, Facebook, LinkedIn, YouTube, Twitter/X, and Google Business. Each account can have independent posting schedules, content calendars, and analytics tracking under your unified dashboard.'
   },
   {
     q: 'How does the AI Content Generator work?',
@@ -43,7 +43,7 @@ const faqData = [
     a: 'Ads Manager integrates with Meta Ads (Facebook & Instagram), Google Ads, LinkedIn Ads, and YouTube Ads. You can create, launch, monitor, and optimize campaigns for all platforms from a single interface with unified budget allocation and cross-platform performance comparisons.'
   },
   {
-    q: 'How is pricing structured for Education Gateway?',
+    q: 'How is pricing structured for OzoneEducation?',
     a: 'We offer tiered plans: Starter (1 user, 3 social accounts, basic analytics), Growth (5 users, unlimited accounts, AI assistant, ads manager), and Enterprise (unlimited users, API access, dedicated support, custom integrations). All plans include a 14-day free trial with no credit card required.'
   },
   {
@@ -56,7 +56,7 @@ const faqData = [
   },
   {
     q: 'Is there an API for custom integrations?',
-    a: 'Yes, Education Gateway offers a RESTful API with full documentation. You can push/pull leads, trigger automations, query analytics, and manage campaigns programmatically. API access is available on the Enterprise plan with generous rate limits and webhook support.'
+    a: 'Yes, OzoneEducation offers a RESTful API with full documentation. You can push/pull leads, trigger automations, query analytics, and manage campaigns programmatically. API access is available on the Enterprise plan with generous rate limits and webhook support.'
   },
   {
     q: 'How do I set up the WhatsApp automation module?',
@@ -135,7 +135,7 @@ export default function HelpCenterPage() {
                 Help Center
               </h1>
               <p style={{ fontSize: '14px', color: 'rgba(255,255,255,0.5)', margin: 0 }}>
-                Education Gateway Knowledge Base
+                OzoneEducation Knowledge Base
               </p>
             </div>
           </div>

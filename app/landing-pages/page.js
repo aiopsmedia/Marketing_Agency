@@ -78,7 +78,7 @@ const SEO_FIELDS = [
   { label: 'OG Title', placeholder: 'Admissions Open at Sunrise Academy 2026-27' },
   { label: 'OG Description', placeholder: 'Give your child the future they deserve with...' },
   { label: 'Keywords', placeholder: 'best school, CBSE, admissions, education, Mumbai' },
-  { label: 'Canonical URL', placeholder: 'https://edu-gateway.io/pages/admission-123' },
+  { label: 'Canonical URL', placeholder: 'https://ozoneeducation.io/pages/admission-123' },
 ];
 
 const LEAD_FORM_FIELDS = [
@@ -589,7 +589,7 @@ function DetailOverview({ page, onPreview }) {
             <div className="flex items-center justify-between">
               <span className="text-[12px] text-[var(--color-text-secondary)]">URL</span>
               <a href={page.url} target="_blank" rel="noopener noreferrer" className="text-[12px] text-[#2563EB] hover:text-[#3B82F6] font-medium flex items-center gap-1 transition-colors">
-                {page.url.replace('https://edu-gateway.io/pages/', '')}
+                {page.url.replace('https://ozoneeducation.io/pages/', '')}
                 <ExternalLink size={10} />
               </a>
             </div>
@@ -740,7 +740,7 @@ function DetailLeads({ page }) {
         <div className="space-y-3">
           {[
             { label: 'Thank You Redirect', value: '/thank-you', type: 'text' },
-            { label: 'Email Notification', value: 'admin@edu-gateway.io', type: 'text' },
+            { label: 'Email Notification', value: 'admin@ozoneeducation.io', type: 'text' },
             { label: 'Auto-Response Subject', value: 'Thank you for your interest!', type: 'text' },
             { label: 'Spam Protection', value: 'reCAPTCHA v3', type: 'text' },
           ].map(setting => (

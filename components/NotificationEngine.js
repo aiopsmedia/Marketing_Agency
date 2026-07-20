@@ -34,9 +34,6 @@ export default function NotificationEngine({ onNotificationsUpdate }) {
     const notif = { ...msg, id, time: 'Just now', timeAgo: Date.now() };
     setRecentList(prev => [notif, ...prev].slice(0, 20));
     setToasts(prev => [...prev, notif].slice(-3));
-    if (onNotificationsUpdate) {
-      setRecentList(prev => { onNotificationsUpdate(prev); return prev; });
-    }
     setTimeout(() => setToasts(prev => prev.filter(n => n.id !== id)), 5000);
   }, [onNotificationsUpdate]);
 

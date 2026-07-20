@@ -2,7 +2,7 @@ import './globals.css';
 import ClientLayout from '../components/ClientLayout';
 
 export const metadata = {
-  title: 'Education Gateway - AI Powered Marketing Automation',
+  title: 'OzoneEducation - AI Powered Marketing Automation',
   description: 'Enterprise AI Marketing Automation Platform for Educational Institutions',
   icons: {
     icon: '/favicon.png',

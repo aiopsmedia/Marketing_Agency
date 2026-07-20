@@ -578,7 +578,7 @@ export default function SEOToolkitPage() {
                     <td className="px-4 py-3">
                       <span className="text-[13px] text-[#22C55E] font-semibold flex items-center gap-2">
                         <StatusDot status="active" size="sm" />
-                        edu-gateway.io (You)
+                        ozoneeducation.io (You)
                       </span>
                     </td>
                     <td className="px-4 py-3 text-center"><span className="text-[13px] text-white font-bold">{domainAuthority}</span></td>

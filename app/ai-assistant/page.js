@@ -516,7 +516,7 @@ export default function AIAssistantPage() {
                   AI Marketing Assistant
                   <span className="px-1.5 py-0.5 rounded-md bg-[#22C55E]/15 text-[#22C55E] text-[9px] font-bold uppercase">Live</span>
                 </h2>
-                <p className="text-[10px] text-[#64748B]">Education Gateway AI Engine</p>
+                <p className="text-[10px] text-[#64748B]">OzoneEducation AI Engine</p>
               </div>
             </div>
           </div>

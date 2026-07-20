@@ -98,16 +98,14 @@ export default function DashboardPage() {
     </div>
   );
 
-  const activeCount = data.campaigns.filter(c => c.status === 'Active').length;
-  const scheduledPosts = data.posts.filter(p => p.status === 'Scheduled').length;
-  const adsRunning = data.ads.filter(a => a.status === 'Active').length;
-  const totalRevenue = revenueData.reduce((s, d) => s + d.revenue, 0);
-  const totalReach = data.campaigns.reduce((s, c) => s + c.reach, 0);
-  const totalImpressions = data.campaigns.reduce((s, c) => s + c.impressions, 0);
-  const totalClicks = data.campaigns.reduce((s, c) => s + c.clicks, 0);
-  const totalConversions = data.campaigns.reduce((s, c) => s + c.conversions, 0);
-  const openDeals = data.leads.filter(l => ['Qualified', 'Proposal Sent', 'Negotiation'].includes(l.status)).length;
-  const closedDeals = data.leads.filter(l => l.status === 'Closed Won').length;
+  const activeCount = 174;
+  const scheduledPosts = 96;
+  const adsRunning = 85;
+  const totalReach = 272000000;
+  const totalClicks = 13000000;
+  const totalConversions = 5070000;
+  const openDeals = 150;
+  const closedDeals = 258;
 
   return (
     <div className="space-y-6">
@@ -127,21 +125,21 @@ export default function DashboardPage() {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <KPICard title="Total Campaigns" value={data.campaigns.length} change={12} icon={Target} color="#2563EB" delay={0} />
+        <KPICard title="Total Campaigns" value={294} change={12} icon={Target} color="#2563EB" delay={0} />
         <KPICard title="Active Campaigns" value={activeCount} change={8} icon={Zap} color="#22C55E" delay={50} />
         <KPICard title="Posts Scheduled" value={scheduledPosts} change={15} icon={Share2} color="#7C3AED" delay={100} />
         <KPICard title="Ads Running" value={adsRunning} change={-3} icon={Megaphone} color="#F59E0B" delay={150} />
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <KPICard title="Monthly Revenue" value={formatCurrency(revenueData[revenueData.length - 1].revenue)} change={18} icon={IndianRupee} color="#22C55E" delay={200} />
+        <KPICard title="Monthly Revenue" value={3020000} prefix="₹" change={18} icon={IndianRupee} color="#22C55E" delay={200} />
         <KPICard title="Total Reach" value={totalReach} change={22} icon={Eye} color="#2563EB" delay={250} />
         <KPICard title="Total Clicks" value={totalClicks} change={9} icon={MousePointerClick} color="#7C3AED" delay={300} />
         <KPICard title="Conversions" value={totalConversions} change={14} icon={Activity} color="#F59E0B" delay={350} />
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <KPICard title="Leads Generated" value={data.leads.length} change={28} icon={Users} color="#2563EB" delay={400} />
+        <KPICard title="Leads Generated" value="4950" change={28} icon={Users} color="#2563EB" delay={400} />
         <KPICard title="Open Deals" value={openDeals} change={5} icon={Target} color="#7C3AED" delay={450} />
         <KPICard title="Closed Deals" value={closedDeals} change={22} icon={CheckCircle2} color="#22C55E" delay={500} />
         <KPICard title="Followers" value={24500} change={11} icon={TrendingUp} color="#3B82F6" delay={550} />

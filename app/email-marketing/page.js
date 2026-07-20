@@ -511,7 +511,7 @@ export default function EmailMarketingPage() {
                     <div className="text-[13px] text-[var(--color-text-secondary)] leading-relaxed space-y-3">
                       <p>Dear Parent,</p>
                       <p>
-                        We are delighted to announce that admissions for the <strong className="text-white">2026-27 academic session</strong> are now open at Education Gateway. Our institution continues to set benchmarks in holistic education, combining academic excellence with cutting-edge technology.
+                        We are delighted to announce that admissions for the <strong className="text-white">2026-27 academic session</strong> are now open at OzoneEducation. Our institution continues to set benchmarks in holistic education, combining academic excellence with cutting-edge technology.
                       </p>
                       <p>
                         <strong className="text-white">Why Choose Us?</strong><br />

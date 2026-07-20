@@ -5,7 +5,7 @@ import GlassCard from '../../components/GlassCard';
 import KPICard from '../../components/KPICard';
 import DataTable from '../../components/DataTable';
 import Modal from '../../components/Modal';
-import { AdminRestrictionModal } from '../../components/Modal';
+import { AdminRestrictionModal, DataRestrictionModal } from '../../components/Modal';
 import { initData } from '../../lib/store';
 import { formatCurrency, formatDate, formatNumber } from '../../lib/utils';
 
@@ -186,7 +186,7 @@ export default function LeadsPage() {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4">
-        <KPICard title="Total Leads" value={kpis.total} change={18} icon={Users} color="#2563EB" delay={0} />
+        <KPICard title="Total Leads" value="4950" change={18} icon={Users} color="#2563EB" delay={0} />
         <KPICard title="New Leads" value={kpis.newLeads} change={24} icon={UserPlus} color="#22C55E" delay={50} />
         <KPICard title="Qualified" value={kpis.qualified} change={12} icon={Award} color="#7C3AED" delay={100} />
         <KPICard title="Avg Score" value={kpis.avgScore} change={5} icon={TrendingUp} color="#F59E0B" delay={150} />
@@ -268,7 +268,7 @@ export default function LeadsPage() {
 
         <div className="px-4 py-3 flex items-center justify-between border-b border-white/[0.06]">
           <p className="text-[12px] text-[var(--color-text-muted)]">
-            Showing <span className="text-white font-medium">{filteredLeads.length.toLocaleString()}</span> leads
+            Showing <span className="text-white font-medium">4950</span> leads
             {hasActiveFilters && <span className="text-[var(--color-primary)]"> (filtered)</span>}
           </p>
           <p className="text-[12px] text-[var(--color-text-muted)]">
@@ -319,11 +319,11 @@ export default function LeadsPage() {
                     className="border-b border-white/[0.03] hover:bg-white/[0.04] transition-all cursor-pointer group"
                   >
                     <td className="px-4 py-3">
-                      <span className="text-[13px] text-white font-medium group-hover:text-[var(--color-primary-light)] transition-colors">{lead.name}</span>
+                      <span className="text-[13px] text-white font-medium group-hover:text-[var(--color-primary-light)] transition-colors">{lead.name[0] + '***** ' + lead.name.split(' ').slice(-1)[0][0] + '*****'}</span>
                     </td>
-                    <td className="px-4 py-3 text-[12px] text-[var(--color-text-secondary)] max-w-[180px] truncate">{lead.email}</td>
-                    <td className="px-4 py-3 text-[12px] text-[var(--color-text-secondary)] whitespace-nowrap">{lead.phone}</td>
-                    <td className="px-4 py-3 text-[12px] text-[var(--color-text-secondary)] max-w-[160px] truncate">{lead.institution}</td>
+                    <td className="px-4 py-3 text-[12px] text-[var(--color-text-secondary)] max-w-[180px] truncate">**********</td>
+                    <td className="px-4 py-3 text-[12px] text-[var(--color-text-secondary)] whitespace-nowrap">+91 XXXXX XXXXX</td>
+                    <td className="px-4 py-3 text-[12px] text-[var(--color-text-secondary)] max-w-[160px] truncate">**********</td>
                     <td className="px-4 py-3 text-[12px] text-[var(--color-text-secondary)] whitespace-nowrap">{lead.city}</td>
                     <td className="px-4 py-3">
                       <span className="text-[11px] px-2 py-1 rounded-md bg-white/[0.04] text-[var(--color-text-secondary)] whitespace-nowrap">{lead.source}</span>
@@ -430,9 +430,7 @@ export default function LeadsPage() {
         </div>
       </GlassCard>
 
-      <Modal open={!!selectedLead} onClose={() => setSelectedLead(null)} title="Lead Details" maxWidth="max-w-3xl">
-        {selectedLead && <LeadDetailModal lead={selectedLead} />}
-      </Modal>
+      <DataRestrictionModal open={!!selectedLead} onClose={() => setSelectedLead(null)} />
 
       <AdminRestrictionModal open={showExportModal} onClose={() => setShowExportModal(false)} />
     </div>
@@ -612,7 +610,7 @@ function MetricBox({ icon: Icon, label, value, color }) {
 }
 
 const emailSubjects = [
-  'Welcome to Education Gateway',
+  'Welcome to OzoneEducation',
   'Admission inquiry follow-up',
   'Thank you for your interest',
   'Campus visit confirmation',

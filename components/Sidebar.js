@@ -69,11 +69,11 @@ export default function Sidebar({ collapsed, onToggle }) {
       >
         <div className={`flex items-center h-16 px-4 ${collapsed ? 'justify-center' : 'gap-3'}`}>
           <div className="w-9 h-9 rounded-xl overflow-hidden flex-shrink-0 flex items-center justify-center bg-white">
-            <img src="/logo.png" alt="Education Gateway" className="w-full h-full object-contain" />
+            <img src="/logo.png" alt="OzoneEducation" className="w-full h-full object-contain" />
           </div>
           {!collapsed && (
             <div className="overflow-hidden">
-              <h1 className="text-[15px] font-bold text-white whitespace-nowrap tracking-tight">Education Gateway</h1>
+              <h1 className="text-[15px] font-bold text-white whitespace-nowrap tracking-tight">OzoneEducation</h1>
               <p className="text-[10px] text-[var(--color-text-muted)] whitespace-nowrap">AI Marketing Platform</p>
             </div>
           )}
@@ -172,10 +172,10 @@ export function MobileSidebar({ open, onClose }) {
             <div className="flex items-center justify-between h-16 px-4">
               <div className="flex items-center gap-3">
                 <div className="w-9 h-9 rounded-xl overflow-hidden flex items-center justify-center bg-white">
-                  <img src="/logo.png" alt="Education Gateway" className="w-full h-full object-contain" />
+                  <img src="/logo.png" alt="OzoneEducation" className="w-full h-full object-contain" />
                 </div>
                 <div>
-                  <h1 className="text-[15px] font-bold text-white tracking-tight">Education Gateway</h1>
+                  <h1 className="text-[15px] font-bold text-white tracking-tight">OzoneEducation</h1>
                   <p className="text-[10px] text-[var(--color-text-muted)]">AI Marketing Platform</p>
                 </div>
               </div>

@@ -229,7 +229,7 @@ export default function TeamPage() {
             Team Management
           </h1>
           <p style={{ color: '#94a3b8', margin: '4px 0 0', fontSize: 14 }}>
-            Education Gateway - AI-Powered Marketing Automation
+            OzoneEducation - AI-Powered Marketing Automation
           </p>
         </div>
         <div style={{ display: 'flex', gap: 10 }}>

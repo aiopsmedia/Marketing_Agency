@@ -8,7 +8,7 @@ import {
 import GlassCard from '../../components/GlassCard';
 import KPICard from '../../components/KPICard';
 import StatusDot from '../../components/StatusDot';
-import { AdminRestrictionModal } from '../../components/Modal';
+import { AdminRestrictionModal, DataRestrictionModal } from '../../components/Modal';
 import { initData } from '../../lib/store';
 import { formatNumber, formatDate, timeAgo } from '../../lib/utils';
 
@@ -53,7 +53,7 @@ const chatbots = [
 
 const chatMessageSamples = [
   { from: 'user', text: 'Hi, I\'m looking for admission details for my daughter.' },
-  { from: 'agent', text: 'Hello! Welcome to Education Gateway. We\'d be happy to help. Which class is your daughter joining?' },
+  { from: 'agent', text: 'Hello! Welcome to OzoneEducation. We\'d be happy to help. Which class is your daughter joining?' },
   { from: 'user', text: 'She is in 5th grade currently, so 6th grade admission.' },
   { from: 'agent', text: 'Great! We have limited seats available for Class 6th. Would you like to:\n\n1. Schedule a campus visit\n2. Get the fee structure\n3. Know about our curriculum' },
   { from: 'user', text: 'Can you share the fee structure?' },
@@ -64,6 +64,7 @@ const chatMessageSamples = [
 
 export default function WhatsAppPage() {
   const data = initData();
+  const [locked] = useState(true);
   const chats = data.whatsappChats || [];
   const [activeTab, setActiveTab] = useState('Inbox');
   const [selectedChat, setSelectedChat] = useState(null);
@@ -721,7 +722,11 @@ export default function WhatsAppPage() {
         ))}
       </div>
 
-      {renderTabContent()}
+      {locked ? (
+        <div className="flex items-center justify-center py-24">
+          <DataRestrictionModal open={true} onClose={() => {}} />
+        </div>
+      ) : renderTabContent()}
 
       <AdminRestrictionModal open={adminModal} onClose={() => setAdminModal(false)} />
     </div>

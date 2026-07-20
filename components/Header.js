@@ -86,7 +86,7 @@ export default function Header({ onMenuToggle, recentNotifications }) {
         </button>
 
         <div className="w-8 h-8 rounded-full overflow-hidden flex items-center justify-center bg-white cursor-pointer">
-          <img src="/logo.png" alt="Education Gateway" className="w-full h-full object-contain" />
+          <img src="/logo.png" alt="OzoneEducation" className="w-full h-full object-contain" />
         </div>
       </div>
 

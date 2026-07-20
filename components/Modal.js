@@ -33,6 +33,28 @@ export default function Modal({ open, onClose, title, children, maxWidth = 'max-
   );
 }
 
+export function DataRestrictionModal({ open, onClose }) {
+  return (
+    <Modal open={open} onClose={onClose} title="Access Restricted" maxWidth="max-w-lg">
+      <div className="text-center py-4">
+        <div className="w-16 h-16 rounded-full bg-[#EF4444]/10 flex items-center justify-center mx-auto mb-4">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#EF4444" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+        </div>
+        <h4 className="text-white text-lg font-semibold mb-2">Locked by the company</h4>
+        <p className="text-[var(--color-text-muted)] text-sm mb-6 leading-relaxed">
+          Lead details are restricted and cannot be viewed at this time. Please contact your administrator for access.
+        </p>
+        <button onClick={onClose} className="btn-primary w-full justify-center">
+          Understood
+        </button>
+      </div>
+    </Modal>
+  );
+}
+
 export function AdminRestrictionModal({ open, onClose }) {
   return (
     <Modal open={open} onClose={onClose} title="Administrator Access Required" maxWidth="max-w-lg">

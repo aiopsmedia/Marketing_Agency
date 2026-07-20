@@ -5,7 +5,7 @@ import { Palette, Type, Image, Download, Upload, Plus, Edit3, Trash2, Eye, Copy,
 import GlassCard from '../../components/GlassCard';
 
 const defaultBrandKit = {
-  name: 'Education Gateway',
+  name: 'OzoneEducation',
   colors: {
     primary: { hex: '#2563EB', name: 'Electric Blue', usage: 'Headlines, CTAs, primary accents' },
     secondary: { hex: '#7C3AED', name: 'Royal Purple', usage: 'Subheadings, secondary buttons, highlights' },
@@ -22,10 +22,10 @@ const defaultBrandKit = {
     mono: { family: 'JetBrains Mono', weights: ['400', '500'], fallback: 'monospace' },
   },
   logo: {
-    primary: '/logos/edu-gateway-primary.svg',
-    white: '/logos/edu-gateway-white.svg',
-    dark: '/logos/edu-gateway-dark.svg',
-    icon: '/logos/edu-gateway-icon.svg',
+    primary: '/logos/ozoneeducation-primary.svg',
+    white: '/logos/ozoneeducation-white.svg',
+    dark: '/logos/ozoneeducation-dark.svg',
+    icon: '/logos/ozoneeducation-icon.svg',
   },
 };
 
@@ -34,7 +34,7 @@ const defaultGuidelines = {
     'Use Electric Blue as the primary CTA color for all conversion points',
     'Maintain minimum 4.5:1 contrast ratio for all text on colored backgrounds',
     'Use the defined typography scale consistently across all platforms',
-    'Include the Education Gateway wordmark with adequate padding (24px minimum)',
+    'Include the OzoneEducation wordmark with adequate padding (24px minimum)',
     'Use glassmorphism cards with 8% white overlay for data presentation',
     'Apply consistent 8px spacing grid for all layout compositions',
   ],
@@ -244,7 +244,7 @@ export default function BrandAssetsPage() {
           Brand Assets
         </h1>
         <p style={{ fontSize: '14px', color: 'rgba(255,255,255,0.6)' }}>
-          Manage your brand identity — colors, typography, logos, and templates for Education Gateway.
+          Manage your brand identity — colors, typography, logos, and templates for OzoneEducation.
         </p>
       </div>
 
@@ -451,7 +451,7 @@ export default function BrandAssetsPage() {
                         color: 'rgba(255,255,255,0.3)',
                       }}
                     >
-                      {variant === 'icon' ? 'EG' : 'Education Gateway'}
+                      {variant === 'icon' ? 'EG' : 'OzoneEducation'}
                     </div>
                     <span style={{ fontSize: '11px', fontWeight: '600', color: 'rgba(255,255,255,0.6)', textTransform: 'capitalize' }}>
                       {variant}
@@ -669,7 +669,7 @@ export default function BrandAssetsPage() {
                 Logo Library
               </h2>
               <p style={{ fontSize: '13px', color: 'rgba(255,255,255,0.5)' }}>
-                All approved logo variants and formats for Education Gateway
+                All approved logo variants and formats for OzoneEducation
               </p>
             </div>
             <button
@@ -708,7 +708,7 @@ export default function BrandAssetsPage() {
                   }}
                 >
                   <div style={{ fontSize: '13px', color: 'rgba(255,255,255,0.25)', fontFamily: 'Inter', fontWeight: '600' }}>
-                    {logo.variant === 'Icon' ? 'EG' : 'Education Gateway'}
+                    {logo.variant === 'Icon' ? 'EG' : 'OzoneEducation'}
                   </div>
                 </div>
                 <div style={{ marginBottom: '8px' }}>
@@ -965,7 +965,7 @@ export default function BrandAssetsPage() {
                 Typography System
               </h2>
               <p style={{ fontSize: '13px', color: 'rgba(255,255,255,0.5)' }}>
-                Font pairings, sizing scale, and spacing guidelines for Education Gateway
+                Font pairings, sizing scale, and spacing guidelines for OzoneEducation
               </p>
             </div>
             <button
