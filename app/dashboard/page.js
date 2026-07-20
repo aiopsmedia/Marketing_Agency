@@ -44,11 +44,11 @@ const channelData = [
 ];
 
 const campaignPerformance = [
-  { name: 'Admissions Push', reach: 45200, conversions: 342, ctr: 4.2 },
-  { name: 'Summer Camp', reach: 38400, conversions: 287, ctr: 3.8 },
-  { name: 'Brand Awareness', reach: 67800, conversions: 198, ctr: 2.9 },
-  { name: 'Webinar Series', reach: 22100, conversions: 456, ctr: 5.1 },
-  { name: 'Parent Engagement', reach: 31500, conversions: 321, ctr: 4.5 },
+  { name: 'NEET Patna', reach: 45200, conversions: 342, ctr: 4.2 },
+  { name: 'NEET Bihar', reach: 38400, conversions: 287, ctr: 3.8 },
+  { name: 'MBBS NEET 5', reach: 67800, conversions: 198, ctr: 2.9 },
+  { name: 'NEET Crash Course', reach: 22100, conversions: 456, ctr: 5.1 },
+  { name: 'NEET Topper Campaign', reach: 31500, conversions: 321, ctr: 4.5 },
 ];
 
 const customTooltipStyle = {
