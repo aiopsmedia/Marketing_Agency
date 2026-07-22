@@ -4,11 +4,7 @@ import ClientLayout from '../components/ClientLayout';
 export const metadata = {
   title: 'OzoneEducation - AI Powered Marketing Automation',
   description: 'Enterprise AI Marketing Automation Platform for Educational Institutions',
-  icons: {
-    icon: '/favicon.png',
-    shortcut: '/favicon.png',
-    apple: '/logo.png',
-  },
+  icons: {},
 };
 
 export default function RootLayout({ children }) {

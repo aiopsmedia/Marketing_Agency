@@ -68,8 +68,8 @@ export default function Sidebar({ collapsed, onToggle }) {
         }}
       >
         <div className={`flex items-center h-16 px-4 ${collapsed ? 'justify-center' : 'gap-3'}`}>
-          <div className="w-9 h-9 rounded-xl overflow-hidden flex-shrink-0 flex items-center justify-center bg-white">
-            <img src="/logo.png" alt="OzoneEducation" className="w-full h-full object-contain" />
+          <div className="w-9 h-9 rounded-xl flex-shrink-0 flex items-center justify-center bg-white text-xl">
+            🎓
           </div>
           {!collapsed && (
             <div className="overflow-hidden">
@@ -128,8 +128,8 @@ export default function Sidebar({ collapsed, onToggle }) {
 
         <div className="px-3 py-3 border-t border-white/[0.06]">
           <div className={`flex items-center gap-3 rounded-xl p-2 ${collapsed ? 'justify-center' : ''}`}>
-            <div className="w-8 h-8 rounded-full overflow-hidden flex items-center justify-center bg-white flex-shrink-0">
-              <img src="/logo.png" alt="AG" className="w-full h-full object-contain" />
+            <div className="w-8 h-8 rounded-full flex items-center justify-center bg-white flex-shrink-0 text-base">
+              🎓
             </div>
             {!collapsed && (
               <div className="flex-1 min-w-0">
@@ -171,8 +171,8 @@ export function MobileSidebar({ open, onClose }) {
           >
             <div className="flex items-center justify-between h-16 px-4">
               <div className="flex items-center gap-3">
-                <div className="w-9 h-9 rounded-xl overflow-hidden flex items-center justify-center bg-white">
-                  <img src="/logo.png" alt="OzoneEducation" className="w-full h-full object-contain" />
+                <div className="w-9 h-9 rounded-xl flex items-center justify-center bg-white text-xl">
+                  🎓
                 </div>
                 <div>
                   <h1 className="text-[15px] font-bold text-white tracking-tight">OzoneEducation</h1>
